@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-sync.
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -18,10 +18,10 @@ namespace Netresearch\Sync\Event;
  * This event is dispatched after a sync dump has been created.
  * It allows listeners to perform actions after the sync.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license GPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de/
  */
 final readonly class AfterSyncEvent
 {

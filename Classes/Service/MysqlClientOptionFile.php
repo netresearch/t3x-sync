@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-sync.
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -33,7 +33,7 @@ use function unlink;
  * connection parameters of TYPO3. The file is readable only by the owner and is removed after the client has
  * run, so the password appears neither on the command line nor in the environment of the client process.
  *
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license GPL-3.0-or-later
  *
  * @see    https://dev.mysql.com/doc/refman/8.4/en/option-files.html

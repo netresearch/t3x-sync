@@ -1,8 +1,8 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Security assurance
 
-This document describes what users can and cannot expect from `nr_sync` in terms of security, its threat model and trust boundaries, the secure design principles it applies and how it counters common weaknesses. It covers the backend modules, the import task, the console command `sync:cache:clear` and the frontend endpoint for clearing caches. The component map is in [ARCHITECTURE.md](ARCHITECTURE.md). Every statement refers to the code at the commit that contains this file. Vulnerabilities are reported as described in [SECURITY.md](../SECURITY.md) and the organisation's [security policy](https://github.com/netresearch/.github/blob/main/SECURITY.md).
+This document describes what users can and cannot expect from `nr_sync` in terms of security, its threat model and trust boundaries, the secure design principles it applies and how it counters common weaknesses. It covers the backend modules, the import task, the console command `sync:cache:clear` and the frontend endpoint for clearing caches. The component map is in [ARCHITECTURE.md](ARCHITECTURE.md). Every statement refers to the code at the commit that contains this file. Vulnerabilities are reported as described in [SECURITY.md](../SECURITY.md) and the organisation's [security policy](https://github.com/lufox-digital/.github/blob/main/SECURITY.md).
 
 Where a statement depends on TYPO3 itself, it refers to TYPO3 13.4.35, the version Composer resolved for `typo3/cms-core: ^13.4` on 2026-09-30 (the repository tracks no `composer.lock`).
 

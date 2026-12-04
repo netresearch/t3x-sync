@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 
 # The shared config sets level 10, treatPhpDocTypesAsCertain, the
 # strictness flags, the excludePaths for .build/ and ext_emconf.php, and the

@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Execution plans
 
 Multi-session work plans for AI agents working on this repository.

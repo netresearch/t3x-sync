@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 
 # Exclude development files from git archive: GitHub source archives and the
 # Composer dist downloads from GitHub. TER packaging (tailor) zips the working

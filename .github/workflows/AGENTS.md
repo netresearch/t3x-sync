@@ -1,12 +1,12 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- Managed by agent: keep sections and order; edit content, not structure. Last updated: 2026-08-19 -->
 
 # AGENTS.md — workflows
 
 <!-- AGENTS-GENERATED:START overview -->
 ## Overview
-GitHub Actions workflows of this repo. Every workflow is a **thin caller** of centrally maintained reusable workflows in `netresearch/typo3-ci-workflows` and `netresearch/.github` — action pinning, harden-runner, and job internals are maintained there, not here.
+GitHub Actions workflows of this repo. Every workflow is a **thin caller** of centrally maintained reusable workflows in `lufox-digital/typo3-ci-workflows` and `lufox-digital/.github` — action pinning, harden-runner, and job internals are maintained there, not here.
 <!-- AGENTS-GENERATED:END overview -->
 
 <!-- AGENTS-GENERATED:START filemap -->
@@ -15,13 +15,13 @@ GitHub Actions workflows of this repo. Every workflow is a **thin caller** of ce
 |------|---------|
 | `ci.yml` | Test matrix (PHP 8.2-8.6 × TYPO3 ^13.4) via `typo3-ci-workflows/ci.yml` |
 | `checks.yml` | Security/quality jobs (CodeQL, gitleaks, zizmor, …) with a `gate` job; byte-identical across t3x repos |
-| `check-template-drift.yml` | Fails when a file governed by the `typo3-extension` template of `netresearch/.github` differs from it; `.github/template.yaml` lists `ci.yml` and `release.yml` as intentional drift |
-| `harness-verify.yml` | Agent-harness consistency check via `netresearch/.github` `script-check.yml` |
+| `check-template-drift.yml` | Fails when a file governed by the `typo3-extension` template of `lufox-digital/.github` differs from it; `.github/template.yaml` lists `ci.yml` and `release.yml` as intentional drift |
+| `harness-verify.yml` | Agent-harness consistency check via `lufox-digital/.github` `script-check.yml` |
 | `release.yml` | Release via `typo3-ci-workflows/release-typo3-extension.yml` |
 | `republish.yml` | Republish via `typo3-ci-workflows/republish.yml` |
-| `auto-merge-deps.yml` | Auto-merge dependency PRs (`netresearch/.github`) |
-| `community.yml` | stale/lock/greetings (`netresearch/.github`) |
-| `labeler.yml` | PR labeling (`netresearch/.github`, config `../labeler.yml`) |
+| `auto-merge-deps.yml` | Auto-merge dependency PRs (`lufox-digital/.github`) |
+| `community.yml` | stale/lock/greetings (`lufox-digital/.github`) |
+| `labeler.yml` | PR labeling (`lufox-digital/.github`, config `../labeler.yml`) |
 <!-- AGENTS-GENERATED:END filemap -->
 
 <!-- AGENTS-GENERATED:START structure -->
@@ -90,7 +90,7 @@ Change matrix values in `with:`; never inline job steps into this repo when a ce
 
 <!-- AGENTS-GENERATED:START help -->
 ## When stuck
-- Reusable workflow sources: https://github.com/netresearch/typo3-ci-workflows and https://github.com/netresearch/.github
+- Reusable workflow sources: https://github.com/lufox-digital/typo3-ci-workflows and https://github.com/lufox-digital/.github
 - GitHub Actions reusable workflow docs: https://docs.github.com/en/actions/using-workflows/reusing-workflows
 - Check sibling t3x repos for the byte-identical `checks.yml` reference
 <!-- AGENTS-GENERATED:END help -->

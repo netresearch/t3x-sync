@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 
 # cat=basic/11; type=boolean; label=LLL:EXT:nr_sync/Resources/Private/Language/locallang.xlf:lock.label
 syncModuleLocked = 0

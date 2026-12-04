@@ -13,15 +13,15 @@
     "authors": [
         {
             "name": "Sebastian Mendel",
-            "email": "sebastian.mendel@netresearch.de",
+            "email": "sebastian.mendel@lufox.de",
             "role": "Developer",
-            "homepage": "https://www.netresearch.de/"
+            "homepage": "https://www.lufox.de/"
         },
         {
             "name": "Rico Sonntag",
-            "email": "rico.sonntag@netresearch.de",
+            "email": "rico.sonntag@lufox.de",
             "role": "Developer",
-            "homepage": "https://www.netresearch.de/"
+            "homepage": "https://www.lufox.de/"
         }
     ],
     "config": {

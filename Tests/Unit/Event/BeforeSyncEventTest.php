@@ -21,10 +21,10 @@ use PHPUnit\Framework\TestCase;
 /**
  * Test case for BeforeSyncEvent.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license GPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 final class BeforeSyncEventTest extends TestCase
 {

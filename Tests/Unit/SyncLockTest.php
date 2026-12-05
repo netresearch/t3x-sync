@@ -24,7 +24,7 @@ use TYPO3\CMS\Core\Configuration\ExtensionConfiguration;
  *
  * @license GPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 final class SyncLockTest extends TestCase
 {

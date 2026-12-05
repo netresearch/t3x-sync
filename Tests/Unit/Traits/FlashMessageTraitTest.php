@@ -25,7 +25,7 @@ use ValueError;
  *
  * @license GPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 final class FlashMessageTraitTest extends TestCase
 {

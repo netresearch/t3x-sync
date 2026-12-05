@@ -25,7 +25,7 @@ use PHPUnit\Framework\TestCase;
  *
  * @license GPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 final class UrlsTest extends TestCase
 {

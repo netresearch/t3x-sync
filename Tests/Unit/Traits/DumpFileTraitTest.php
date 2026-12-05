@@ -25,7 +25,7 @@ use TYPO3\CMS\Core\Database\ConnectionPool;
  *
  * @license GPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 final class DumpFileTraitTest extends TestCase
 {
